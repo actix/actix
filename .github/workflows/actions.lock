@@ -4,29 +4,29 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/ci-post-merge.yml':
-        - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
+        - 'actions-rust-lang/setup-rust-toolchain@v2.0.2'
         - 'actions/checkout@v7.0.1'
         - 'rui314/setup-mold@main'
         - 'taiki-e/install-action@v2.91.12'
     '.github/workflows/ci.yml':
-        - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
+        - 'actions-rust-lang/setup-rust-toolchain@v2.0.2'
         - 'actions/checkout@v7.0.1'
         - 'rui314/setup-mold@main'
         - 'taiki-e/install-action@v2.91.12'
     '.github/workflows/clippy-fmt.yml':
-        - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
+        - 'actions-rust-lang/setup-rust-toolchain@v2.0.2'
         - 'actions/checkout@v7.0.1'
         - 'giraffate/clippy-action@v1.0.1'
         - 'zizmorcore/zizmor-action@v0.9.2'
     '.github/workflows/coverage.yml':
-        - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
+        - 'actions-rust-lang/setup-rust-toolchain@v2.0.2'
         - 'actions/checkout@v7.0.1'
         - 'codecov/codecov-action@v7.1.1'
         - 'taiki-e/install-action@v2.91.12'
 dependencies:
-    'actions-rust-lang/setup-rust-toolchain@v2.0.1':
-        ref: 'v2.0.1'
-        commit: 'sha1-a188e68d0fd2bd36ad51dccb2b07ba6e75105f30'
+    'actions-rust-lang/setup-rust-toolchain@v2.0.2':
+        ref: 'v2.0.2'
+        commit: 'sha1-3f76200202540b8520e0c156f4476e06c333d410'
         owner_id: 103899579
         repo_id: 482610590
         uses:
